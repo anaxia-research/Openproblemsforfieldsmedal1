@@ -22,4 +22,5 @@
 | [`LiouvilleEnergy/`](LiouvilleEnergy) | Lean 4 project over Mathlib | `lake exe cache get && lake build` |
 | [`scripts/`](scripts) | axiom audit | `lake env lean scripts/Axioms.lean` |
 | [`julia/`](julia) | identities, constants, certificates; the constants of the window theorem (gamma tail, balancing and optimality) in `window_certificates.jl` | `julia --project=julia julia/energy_checks.jl`, `julia --project=julia julia/window_certificates.jl` |
+| [`julia/cm/`](julia/cm) | CM fields: ball-arithmetic check of the relative class number bound (every CM field of degree at least 100 has h⁻ ≥ 2) in `cm_degree_bound.jl`, and the recomputation of the 335 normal CM fields of Hofmann and Sircana in `cm_fields_check.jl` (Hecke) | `julia --project=julia/cm julia/cm/cm_degree_bound.jl` |
 | [`certificate/`](certificate) | weak-independence certificate (Python, FLINT/Arb) | `python3 certificate/verify.py …` |
