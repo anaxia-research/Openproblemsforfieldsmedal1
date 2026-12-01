@@ -1,0 +1,8 @@
+212: n=52, disc={'2': 52, '53': 51}, rd=[98.207965 +/- 4.42e-7], principal split primes 34 (< 95402), ramified principal prime of norm 53, c=5.8: B=[0.36618493 +/- 3.57e-9], h <= [8.8396133 +/- 7.18e-9]: ok
+243: n=81, disc={'3': 364}, rd=[139.34791 +/- 1.95e-6], principal split primes 893 (< 999218), ramified principal prime of norm 3, c=6.2: B=[1.7387334 +/- 4.85e-8], h <= [1.7245313 +/- 2.16e-8]: ok
+212: discriminant of the maximal real subfield = {'2': 52, '53': 51}: ok
+243: discriminant of the maximal real subfield = {'3': 364}: ok
+K4 = Q[x]/(x^4-53x^2+53): totally real, disc 2^4*53^3, class group [5], bnfcertify=1: ok
+B_{29,1}: n=29, disc=29^56, all 37 split primes < 10000 principal, c=6.0: B=[1.3790202 +/- 6.23e-10], h <= [5.0460336 +/- 3.66e-8]; primes l <= 5 with l^ord_p(l): [(2, 268435456), (3, 22876792454961), (5, 6103515625)] -> h=1: ok
+B_{31,1}: n=31, disc=31^60, all 40 split primes < 10000 principal, c=6.6: B=[1.4118827 +/- 2.18e-8], h <= [8.1349573 +/- 8.81e-9]; primes l <= 8 with l^ord_p(l): [(2, 32), (3, 205891132094649), (5, 125), (7, 4747561509943)] -> h=1: ok
+PASS
