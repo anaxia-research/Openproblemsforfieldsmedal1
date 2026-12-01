@@ -1,0 +1,29 @@
+512: element of norm 3583: ok
+512: element of norm 5119: ok
+512: element of norm 6143: ok
+512: element of norm 7681: ok
+512: element of norm 8191: ok
+512: element of norm 10753: ok
+512: element of norm 11777: ok
+512: element of norm 12289: ok
+512: element of norm 12799: ok
+512: element of norm 13313: ok
+512: n=128, log rd=1023 log2/128, c=8.7, B=[0.2104789765 +/- 1.59e-11], h <= [129.7746377 +/- 3.94e-8]
+157: n=78, principal split primes used 0 (smallest []), c=8.8, B=[0.0588627 +/- 2.56e-8], h <= [859.28712 +/- 2.02e-6] < 80000: ok
+163: n=81, principal split primes used 0 (smallest []), c=9.2, B=[0.0422921 +/- 3.87e-8], h <= [1888.2779 +/- 3.54e-5] < 320000: ok
+167: n=83, principal split primes used 0 (smallest []), c=9.6, B=[0.0375820 +/- 2.83e-8], h <= [3462.2153 +/- 2.06e-5] < 80000: ok
+173: n=86, principal split primes used 0 (smallest []), c=10.2, B=[0.0280384 +/- 2.72e-9], h <= [9998.9256 +/- 2.23e-5] < 80000: ok
+179: n=89, principal split primes used 0 (smallest []), c=11.0, B=[0.0234355 +/- 4.12e-8], h <= [35982.072 +/- 9.30e-5] < 80000: ok
+181: n=90, principal split primes used 0 (smallest []), c=11.4, B=[0.0253978 +/- 2.49e-9], h <= [59570.063 +/- 3.22e-4] < 80000: ok
+191: n=95, principal split primes used 12 (smallest [277331, 517609, 76042831]), c=12.2, B=[0.0227898 +/- 4.71e-8], h <= [219040.37 +/- 2.62e-4] < 880000: ok
+193: n=96, principal split primes used 10 (smallest [773, 1543, 1931]), c=8.0, B=[0.805389 +/- 4.21e-7], h <= [20.026068 +/- 3.04e-7] < 80000: ok
+197: n=98, principal split primes used 1 (smallest [1181]), c=9.2, B=[0.0711123 +/- 1.45e-8], h <= [928.19635 +/- 1.13e-6] < 80000: ok
+199: n=99, principal split primes used 2 (smallest [26267, 29453]), c=11.4, B=[0.0351356 +/- 1.10e-9], h <= [39145.706 +/- 2.14e-5] < 80000: ok
+211: n=105, principal split primes used 1 (smallest [2111]), c=10.8, B=[0.0454054 +/- 4.64e-8], h <= [11768.963 +/- 3.95e-4] < 80000: ok
+223: n=111, principal split primes used 10 (smallest [14717, 20963, 28099]), c=10.6, B=[0.0760952 +/- 8.85e-9], h <= [4989.5744 +/- 1.84e-5] < 80000: ok
+227: n=113, principal split primes used 4 (smallest [1361, 7717, 20431]), c=9.6, B=[0.0721793 +/- 1.95e-8], h <= [1324.1011 +/- 2.49e-5] < 80000: ok
+229: n=114, principal split primes used 10 (smallest [6871, 20611, 34807]), c=10.6, B=[0.0755965 +/- 4.14e-8], h <= [4890.3171 +/- 1.87e-5] < 240000: ok
+233: n=116, principal split primes used 4 (smallest [467, 53591, 76423]), c=9.2, B=[0.0863115 +/- 3.31e-8], h <= [646.07621 +/- 1.36e-6] < 80000: ok
+239: n=119, principal split primes used 4 (smallest [2389, 10993, 271981]), c=11.4, B=[0.0398274 +/- 3.08e-8], h <= [28730.121 +/- 3.50e-4] < 80000: ok
+241: n=120, principal split primes used 8 (smallest [1447, 5783, 12049]), c=9.6, B=[0.111313 +/- 1.73e-7], h <= [808.50847 +/- 2.05e-6] < 80000: ok
+PASS
